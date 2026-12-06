@@ -12,7 +12,6 @@ from pydantic import ValidationError
 
 from rut.score import Signals, score
 
-
 OPTIONAL_FIELDS = {
     "front_passed_24h",
     "temp_vs_normal_f",

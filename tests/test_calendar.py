@@ -1,6 +1,9 @@
 from datetime import date, timedelta
+
 import pytest
+
 from rut.calendar import phase_for
+
 
 @pytest.mark.parametrize("value,expected", [
     ("2026-10-25", "outside"),
