@@ -1,5 +1,5 @@
 httpx
-pydantic>=2,<3
+pydantic>=2.14.4,<3
 pandas
 pyarrow
 huggingface-hub
